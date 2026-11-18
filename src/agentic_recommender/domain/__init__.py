@@ -1,0 +1,31 @@
+from agentic_recommender.domain.models import (
+    Candidate,
+    Citation,
+    Critique,
+    Explanation,
+    Interaction,
+    Item,
+    RankedItem,
+    Recommendation,
+    RetrievalPlan,
+    Review,
+    ShoppingIntent,
+    Tool,
+    UserProfile,
+)
+
+__all__ = [
+    "Candidate",
+    "Citation",
+    "Critique",
+    "Explanation",
+    "Interaction",
+    "Item",
+    "RankedItem",
+    "Recommendation",
+    "RetrievalPlan",
+    "Review",
+    "ShoppingIntent",
+    "Tool",
+    "UserProfile",
+]
